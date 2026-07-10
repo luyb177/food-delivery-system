@@ -1,0 +1,38 @@
+app:
+  name: food-delivery-system
+  version: 0.1.0
+
+http:
+  host: 127.0.0.1
+  port: 8888
+
+security:
+  password_salt: replace-with-a-local-salt
+  verification_code_ttl_seconds: 300
+  token_secret: replace-with-a-long-local-secret
+  token_ttl_seconds: 86400
+
+storage:
+  type: mysql
+
+data:
+  directory: data
+  users_file: users.txt
+  addresses_file: addresses.txt
+  merchants_file: merchants.txt
+  dishes_file: dishes.txt
+  orders_file: orders.txt
+
+mysql:
+  host: your-mysql-host
+  port: 3306
+  database: food_delivery_system
+  user: your-user
+  password: your-password
+
+email:
+  enabled: false
+  from: your-mail@qq.com
+  password: smtp-app-password
+  smtp_host: smtp.qq.com
+  smtp_port: 465

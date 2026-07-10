@@ -1,0 +1,66 @@
+# IDE and editor settings
+.idea/
+*.iml
+.vscode/
+.fleet/
+*.swp
+*.swo
+
+# CMake and local build directories
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Build outputs
+build/
+build-*/
+out/
+bin/
+lib/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# macOS
+.DS_Store
+
+# Logs, caches and temporary files
+*.log
+*.tmp
+*.temp
+.cache/
+.clangd/
+*.pid
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+backend/config/app.yaml
+backend/config/*.local.yaml
+backend/config/*.secret.yaml
+
+# Local runtime data
+data/*.txt
+backend/data/*.txt
+data/*.local
+data/*.bak
+backend/data/*.local
+backend/data/*.bak
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
